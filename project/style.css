@@ -1,0 +1,398 @@
+*{
+    margin:0;
+    padding: 0;
+   
+}
+
+/* body{
+    height:200;
+    width: 200;
+} */
+svg path{
+fill: rgb(239, 162, 30);
+stroke: rgb(0, 0, 0);
+stroke-width: 1.3;
+}
+ path:hover{
+    fill: rgb(60, 243, 28);
+    transition: 1.8s;
+    cursor: pointer;
+ }
+body svg{
+margin-left: 600px;
+margin-top: 50px;
+    
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+  }
+/* html{
+    transform:scale(1.1)
+    
+} */
+
+.UNESCO-button {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/unescosites.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left:140px ;
+}
+.UNESCO-button:hover {
+    transform: scale(1.05);
+}
+.LANGUAGE-button {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/LANGUAGE_background.jpg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(11, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left:140px ;
+}
+.button-container {
+    margin: 250px ;
+    padding: 1%;
+    margin-bottom: 0%;
+}
+.LANGUAGE-button:hover {
+    transform: scale(1.05);
+}
+
+.community-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/community_background.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left:140px ;
+}
+
+.community-btn:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+.live-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/live_sessions_background.jpg'); /* Replace with your live sessions background image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left:140px ;
+}
+
+.live-btn:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+.events-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/upcoming_events_background.jpg'); /* Replace with your events background image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.events-btn:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+.history-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/history_of_india_background.jpg'); /* Replace with your history background image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(1, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.history-btn:hover {
+    transform: scale(1.05); /* Slight zoom effect on hover */
+}
+.religious-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/religious_site_background.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.religious-btn:hover{
+    transform: scale(1.05);
+}
+.festivals-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/festivals_background.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(2, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.festivals-btn:hover {
+    transform: scale(1.05);
+}
+.Litrates-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/litrates_background.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.Litrates-btn:hover {
+    transform: scale(1.05);
+}
+.traditional-attire-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/traditional_attire_background.jpg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.traditional-attire-btn:hover {
+    transform: scale(1.05);
+}
+.traditional-medicine-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/traditional_medicine_background.jpeg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.traditional-medicine-btn:hover {
+    transform: scale(1.05);
+}
+.art-craft-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/art_craft_background.jpg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.art-craft-btn:hover {
+    transform: scale(1.05);
+}
+.booking-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/booking_background.jpg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.booking-btn:hover {
+    transform: scale(1.05);
+}
+.courses-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/courses_background.jpg'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+}
+
+.courses-btn:hover {
+    transform: scale(1.05);
+}
+.packages-btn {
+    width: 150px;
+    height: 80px;
+    background-image: url('images/packages_background.webp'); /* Replace with the path to your image */
+    background-size: cover;
+    background-position: center;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin-left: 140px;
+    margin-bottom: 0;
+}
+
+.packages-btn:hover {
+    transform: scale(1.05);
+}
+.button-container {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-content: center; /* Centers the buttons horizontally */
+    gap: 25px; /* Adds space between the buttons */
+}
+button,a{
+    text-decoration: none;
+ width:100px;
+}
+h1{
+    text-align: center;
+}

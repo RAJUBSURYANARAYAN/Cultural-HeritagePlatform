@@ -1,0 +1,85 @@
+/* Apply a background image across the page */
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('images/andhra_pradesh_background.webp');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* Add a semi-transparent background for better readability */
+header, .attire-container, footer {
+    background: rgba(0, 0, 0, 0.6); /* Black with transparency */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Style the main header */
+header {
+    text-align: center;
+    padding: 50px 0;
+}
+
+h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Styling sections for the traditional attire */
+.state {
+    padding: 50px;
+    text-align: center;
+    
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* Styling attire sections */
+.attire-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+   
+}
+
+.attire {
+    width: 45%;
+}
+
+h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.attire img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.attire p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+
+/* Footer style */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1em;
+    background: rgba(0, 0, 0, 0.7);
+}
+.grid{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+}
