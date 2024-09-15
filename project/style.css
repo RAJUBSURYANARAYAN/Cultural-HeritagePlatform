@@ -24,12 +24,26 @@ margin-top: 50px;
     
 }
 
+
 .container {
+    position: relative;
     width: 100%;
     height: 100%;
-  }
+    overflow: hidden; /* Ensure the pseudo-element doesn't overflow the container */
+}
 
-
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("images/HOMEPAGE.jpg") repeat; /* Repeat the background image */
+    background-size: auto; /* Use default size for the repeating image */
+    opacity: 0.3; /* Adjust the opacity as needed */
+    z-index: -1; /* Ensure the image is behind the content */
+}
 .UNESCO-button {
     width: 150px;
     height: 80px;
